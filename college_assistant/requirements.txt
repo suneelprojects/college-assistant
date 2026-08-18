@@ -1,0 +1,44 @@
+openai ## Direct Provider SDK
+python-dotenv ## Reads the API key from .env file
+langchain ## Main framework
+langchain-core ## Core components
+langchain-openai ## OpenAI integration
+
+#### Document Loader
+langchain-community 
+pypdf
+reportlab
+
+### Text Splitting
+langchain-text-splitters 
+
+### HTML Parsing Support
+beautifulsoup4
+lxml
+
+### Local Embeddings through the ollama service
+langchain-ollama
+
+## Free Local Embeddings in Python
+langchain-huggingface
+sentence-transformers
+
+## Local Vector indexing and similarity search
+faiss-cpu
+
+## Vector database with collections and metadata filters
+langchain-chroma
+chromadb
+
+## Reusable RAG and Tracing
+langchain
+langsmith
+
+## Hybrid Retrieval
+rank-bm25
+
+## GenAI APP 1
+pypdf
+langchain-text-splitters
+pydantic
+streamlit
